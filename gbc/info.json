@@ -1,0 +1,150 @@
+{
+  "name": "Standard GBC - Pixel Perfect",
+  "identifier": "com.delta.gbc.standard.pixelperfect",
+  "gameTypeIdentifier": "com.rileytestut.delta.game.gbc",
+  "debug": false,
+  "representations": {
+    "iphone": {
+      "standard": {
+        "portrait": {
+          "assets": {
+            "resizable" : "iphone_portrait.pdf"
+          },
+          "items": [
+            {
+              "inputs": {
+                "up": "up",
+                "down": "down",
+                "left": "left",
+                "right": "right"
+              },
+              "frame": {
+                "x": 14,
+                "y": 903,
+                "width": 307,
+                "height": 306
+              },
+              "extendedEdges": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+              }
+            },
+            {
+              "inputs": [
+                "a"
+              ],
+              "frame": {
+                "x": 564,
+                "y": 915,
+                "width": 150,
+                "height": 150
+              },
+              "extendedEdges": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+              }
+            },
+            {
+              "inputs": [
+                "b"
+              ],
+              "frame": {
+                "x": 411,
+                "y": 1055,
+                "width": 150,
+                "height": 150
+              },
+              "extendedEdges": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+              }
+            },
+            {
+              "inputs": [
+                "start"
+              ],
+              "frame": {
+                "x": 388,
+                "y": 1249,
+                "width": 105,
+                "height": 83
+              },
+              "extendedEdges": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+              }
+            },
+            {
+              "inputs": [
+                "select"
+              ],
+              "frame": {
+                "x": 249,
+                "y": 1249,
+                "width": 105,
+                "height": 83
+              },
+              "extendedEdges": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+              }
+            },
+            {
+              "inputs": [
+                "menu"
+              ],
+              "frame": {
+                "x": 0,
+                "y": 1249,
+                "width": 105,
+                "height": 83
+              },
+              "extendedEdges": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "screens": [
+            {
+              "inputFrame": {
+                "x": 0,
+                "y": 0,
+                "width": 160,
+                "height": 144
+              },
+              "outputFrame": {
+                "x": 54,
+                "y": 54,
+                "width": 640,
+                "height": 576
+              }
+            }
+          ],
+          "mappingSize": {
+            "width": 750,
+            "height": 1334
+          },
+          "extendedEdge": {
+            "top": 15,
+            "bottom": 15,
+            "left": 15,
+            "right": 15
+          }
+        }
+      }
+    }
+  }
+}
